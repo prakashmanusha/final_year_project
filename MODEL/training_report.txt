@@ -1,0 +1,20 @@
+AI MODEL TRAINING REPORT
+========================
+
+=== MOTOR CLAIMS MODEL TRAINING ===
+
+[Forecasting] Monthly Claim Volume Model trained. MSE: 304.84
+[Cost Estimation] Gradient Boosting RMSE: 234825.88
+[Classification] Random Forest Accuracy (Predicting Damage Type): 0.01
+
+-- Feature Importance (Cost Estimation) --
+CLASS: 0.0312
+CAUSE: 0.0335
+DAMAGE: 0.9353
+
+[System] Motor Models and Encoders saved to disk.
+
+=== NON-MOTOR CLAIMS MODEL TRAINING ===
+[Cost Estimation] Random Forest RMSE: 737347.49
+[Forecasting] Non-Motor Linear Regression Volume Model trained.
+[System] Non-Motor Models (Cost + Forecast) saved to disk.

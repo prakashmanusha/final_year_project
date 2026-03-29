@@ -1,0 +1,51 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# VSCode
+.vscode/
+
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+BE/demo/.mvn/
+BE/demo/mvnw
+BE/demo/mvnw.cmd
+*.log
+
+# Maven
+.mvn/
+
+# Node / React
+node_modules/
+FE/fypfe/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+FE/fypfe/build/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+MODEL/.venv/
+MODEL/venv/
+*.egg-info/
+dist/
+build/
+*.pkl
+*.joblib
+.env
+
+# IDE
+.idea/
+*.iml
