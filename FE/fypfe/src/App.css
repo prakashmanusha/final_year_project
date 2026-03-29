@@ -1,0 +1,24 @@
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  margin-left: 250px;
+  /* Width of navbar */
+  padding: 2rem;
+  background-color: var(--background-bg);
+}
+
+.main-content-full {
+  flex: 1;
+  padding: 0;
+  background-color: var(--background-bg);
+}
+
+@media (max-width: 768px) {
+  .main-content {
+    margin-left: 0;
+  }
+}
